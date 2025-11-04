@@ -1,0 +1,132 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f0f8ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #004aad;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #007bff;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+button:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+}
+
+#fileInput {
+    padding: 10px;
+    border: 2px dashed #007bff;
+    border-radius: 8px;
+    background: #f8f9fa;
+    width: 200px;
+}
+
+#loading {
+    font-weight: bold;
+    color: #007bff;
+    min-height: 24px;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.images {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.images > div {
+    flex: 1;
+    min-width: 300px;
+}
+
+.images h3 {
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+.images img {
+    max-width: 100%;
+    max-height: 400px;
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#preview, #outputImage {
+    display: none;
+}
+
+.tip {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Show images when they have content */
+#preview[src]:not([src=""]), 
+#outputImage[src]:not([src=""]) {
+    display: block;
+}
+
+/* Status colors */
+#loading.success {
+    color: #28a745;
+}
+
+#loading.error {
+    color: #dc3545;
+}
+
+#loading.warning {
+    color: #ffc107;
+}

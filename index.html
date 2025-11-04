@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Redaction Tool</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@v5.0.1/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🔒 Privacy Redaction Tool</h1>
+    <p>Upload an image to automatically detect and blur sensitive information like license plates, phone numbers, credit cards, and emails.</p>
+
+    <div class="controls">
+      <input type="file" id="fileInput" accept="image/*" />
+      <button id="detectBtn">Detect & Redact</button>
+      <button id="downloadBtn">Download Redacted Image</button>
+    </div>
+
+    <p id="loading">Ready to process images...</p>
+
+    <div class="images">
+      <div>
+        <h3>Original Image</h3>
+        <img id="preview" src="" alt="Original" />
+      </div>
+      <div>
+        <h3>Redacted Image</h3>
+        <img id="outputImage" src="" alt="Redacted result" />
+      </div>
+    </div>
+
+    <canvas id="canvas" style="display: none;"></canvas>
+
+    <p class="tip">Tip: Use clear images with readable text for better detection accuracy.</p>
+    <p class="tip">Supported: License Plates, Phone Numbers, Credit Cards, Emails, SSN</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
